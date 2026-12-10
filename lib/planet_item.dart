@@ -23,7 +23,7 @@ class PlanetItem extends StatelessWidget {
           Navigator.push(
             context,
             MaterialPageRoute(
-              builder: (context) => PlanetDetailsScreen(),
+              builder: (context) => PlanetDetailsScreen(planet: planet),
             ),
           );
         },

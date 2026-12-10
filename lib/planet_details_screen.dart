@@ -1,14 +1,17 @@
 import 'package:flutter/material.dart';
+import 'planet.dart';
 
 class PlanetDetailsScreen extends StatelessWidget {
-  const PlanetDetailsScreen({super.key});
+  final Planet planet;
+
+  const PlanetDetailsScreen({super.key, required this.planet});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
         title: Text(
-          'Planet Details',
+          planet.name,
           style: TextStyle(color: Colors.white),
         ),
         centerTitle: true,
@@ -17,7 +20,7 @@ class PlanetDetailsScreen extends StatelessWidget {
       ),
       body: Padding(
         padding: EdgeInsets.all(20),
-        child: Image.asset('assets/images/earth.png'),
+        child: Image.asset(planet.image),
       ),
     );
   }
