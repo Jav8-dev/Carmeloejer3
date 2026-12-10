@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'planet.dart';
-import 'planet_details_screen.dart';
 
 class PlanetItem extends StatelessWidget {
   final Planet planet;
@@ -20,11 +19,10 @@ class PlanetItem extends StatelessWidget {
         ),
         trailing: Icon(Icons.arrow_forward_ios, size: 16),
         onTap: () {
-          Navigator.push(
+          Navigator.pushNamed(
             context,
-            MaterialPageRoute(
-              builder: (context) => PlanetDetailsScreen(planet: planet),
-            ),
+            '/details',
+            arguments: planet,
           );
         },
       ),

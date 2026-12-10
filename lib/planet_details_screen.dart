@@ -2,12 +2,12 @@ import 'package:flutter/material.dart';
 import 'planet.dart';
 
 class PlanetDetailsScreen extends StatelessWidget {
-  final Planet planet;
-
-  const PlanetDetailsScreen({super.key, required this.planet});
+  const PlanetDetailsScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
+    Planet planet = ModalRoute.of(context)!.settings.arguments as Planet;
+
     return Scaffold(
       appBar: AppBar(
         title: Text(
