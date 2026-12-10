@@ -3,8 +3,9 @@ import 'planet.dart';
 
 class PlanetItem extends StatelessWidget {
   final Planet planet;
+  final int index;
 
-  const PlanetItem({super.key, required this.planet});
+  const PlanetItem({super.key, required this.planet, required this.index});
 
   @override
   Widget build(BuildContext context) {
@@ -19,11 +20,7 @@ class PlanetItem extends StatelessWidget {
         ),
         trailing: Icon(Icons.arrow_forward_ios, size: 16),
         onTap: () {
-          Navigator.pushNamed(
-            context,
-            '/details',
-            arguments: planet,
-          );
+          Navigator.pushNamed(context, '/details/$index');
         },
       ),
     );

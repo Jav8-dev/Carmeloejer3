@@ -22,7 +22,7 @@ class HomeScreen extends StatelessWidget {
       body: ListView.separated(
         itemCount: planets.length,
         itemBuilder: (context, index) {
-          return PlanetItem(planet: planets[index]);
+          return PlanetItem(planet: planets[index], index: index);
         },
         separatorBuilder: (context, index) {
           return Divider(height: 1);
